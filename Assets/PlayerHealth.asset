@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: PlayerHealth
   m_EditorClassIdentifier: Assembly-CSharp::FloatVariableSO
   initialValue: 100
-  value: 100
+  value: 20
